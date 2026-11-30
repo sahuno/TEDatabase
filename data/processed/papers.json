@@ -514,8 +514,8 @@
     "journal": "bioRxiv : the preprint server for biology",
     "year": "2026",
     "abstract": "MET exon 14 skipping is a pathogenic event that results in decreased ubiquitin-mediated degradation of the MET receptor, sustained oncogenic signaling, and conferred sensitivity to MET tyrosine kinase inhibitors. While exon 14 skipping is most commonly caused by somatically acquired base substitutions and small indels near the exon 14 splice sites, here we report nine cases in which long interspersed element-1 (LINE-1, L1)-mediated insertions within or adjacent to MET exon 14, including one case of a LINE-1-mediated pseudogene insertion, appear to cause exon 14 skipping. These describe the first recurrent and clinically actionable mutations caused by LINE-1 retrotransposition in cancer.",
-    "pdf_path": "/home/runner/work/TEDatabase/TEDatabase/data/raw/papers/41757089.pdf",
-    "pdf_available": true,
+    "pdf_path": null,
+    "pdf_available": false,
     "supplement_paths": []
   },
   "41767206": {
@@ -643,6 +643,22 @@
     "journal": "Cell genomics",
     "year": "2026",
     "abstract": "Mobile element insertions (MEIs) shape the human genome in both germline and somatic tissues. While inherited MEIs are well characterized, identifying somatic MEIs (sMEIs) in non-cancer tissues remains challenging due to their low allelic fraction and repetitive nature. Here, we present an integrative framework for sMEI mapping that leverages modern sequencing technologies and analytical innovations. We first benchmarked sMEI detection methods, demonstrating advantages of long-read and MEI-targeted sequencing for ultra-rare events, and established an effective cross-platform integrative approach using a mixture of well-established cell lines. Haplotype phasing and donor-specific genome assemblies further refined sMEI calls by distinguishing germline and false signals in in silico tumor-normal mixtures. We also developed a source-tracing approach based on sequence variation within MEIs, expanding the catalog of active source elements beyond traditional transduction-based inference. Applying this framework to benchmark donor tissues, we detected rare somatic L1 insertions in all four tissue types examined, revealing structural and source diversity. Our work provides a foundational framework and biological insight into somatic retrotransposition in the human body.",
+    "pdf_path": null,
+    "pdf_available": false,
+    "supplement_paths": []
+  },
+  "43089443": {
+    "pmid": "43089443",
+    "pmcid": "PMC13803142",
+    "doi": "10.3390/genes17111447",
+    "title": "Whole-Genome Sequencing Reveals Somatic LINE-1 and Alu Retrotransposition Extending Beyond Lung Tumors into Adjacent Normal Tissue.",
+    "authors": [
+      "Jacob-Hirsch Jasmine",
+      "Eyal Eran"
+    ],
+    "journal": "Genes",
+    "year": "2026",
+    "abstract": "Background/Objectives: LINE-1 (L1) retrotransposons and the Alu elements they mobilize can generate new genomic insertions, which represent a recognized source of genomic instability in lung cancer. Whether this activity is confined to tumors or also occurs in the surrounding histologically normal lung has remained unclear, because most studies have searched for insertions only in tumors. Methods: We sequenced the whole genomes (~100×) of matched tumor (T), adjacent histologically normal lung (NT) and blood (WB) from 55 patients with lung cancer. We searched both lung tissues symmetrically for tissue-restricted L1 and Alu insertions with xTea, using blood as the constitutional reference, and controlled for recurrent and known polymorphic loci, allele frequency and detection power. Results: Candidate tissue-restricted insertions were detected at comparable levels in T and NT, with no tumor excess at the cohort level, although individual patients differed widely. Burdens in the two lung tissues were correlated within each patient (L1, ρ = 0.84; Alu, ρ = 0.61; both p < 10-5), and Alu burden increased with age. These patterns held among insertions for which the matched tissue had high detection power. Conclusions: Somatic retrotransposition in the lung does not appear to be confined to the tumor. Instead, it may reflect a patient-level propensity shared by the tumor and adjacent normal lung, a hypothesis that warrants long-read validation and comparison with lung tissue from cancer-free individuals.",
     "pdf_path": null,
     "pdf_available": false,
     "supplement_paths": []
