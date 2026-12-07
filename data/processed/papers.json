@@ -662,5 +662,28 @@
     "pdf_path": null,
     "pdf_available": false,
     "supplement_paths": []
+  },
+  "43136663": {
+    "pmid": "43136663",
+    "pmcid": "PMC13837178",
+    "doi": "10.1002/alz71965_007155",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+    "authors": [
+      "Zhou Weichen",
+      "Bessell Brandt",
+      "McDonald Torrin L",
+      "Losh Steven J",
+      "Switzenberg Jessica A",
+      "Mumm Camille",
+      "Boyle Alan P",
+      "Mills Ryan E",
+      "Omenn Gilbert S"
+    ],
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "year": "2026",
+    "abstract": "Somatic mutations have emerged as a potential contributor to the pathogenesis of Alzheimer's disease (AD) and other neurological disorders. Retrotransposon insertions are prevalent in individual neurons of the human cerebral cortex, a region critically implicated in AD progression. Recent studies have further linked Tau-mediated pathological mechanisms to increased retrotransposition activity and somatic mutagenesis. Despite their potential importance, these events are frequently underrepresented in genomic analyses due to the repetitive nature of transposable elements. To overcome this limitation, we developed a novel platform, TEnCATS, which integrates CRISPR-Cas9-based targeting with long-read sequencing to capture both the insertion site and several kilobases of flanking genomic context. Using this approach, we interrogated actively mobile transposable elements, including L1Hs, AluYa, and AluYb, which together comprise the majority of currently active elements in the human genome. We applied TEnCATS across multiple brain regions from 13 individuals with and without AD to evaluate the enrichment and potential impact of somatic retrotransposition in AD. Our analysis identified three somatic L1Hs and twelve somatic AluY insertion candidates across 66 samples. Notably, 13 of these 15 candidates were detected in AD cases, with nine occurring exclusively in cortical regions. Several insertions were located within intronic regions of genes implicated in membrane and synaptic function, including DSCAM, BCHE, and KCTD8, as well as one exonic insertion in DOC2A. Together, these findings highlight somatic retrotransposition as a previously underappreciated source of neuronal genomic mosaicism, establish a framework for systematically interrogating its landscape, and support its potential contribution to Alzheimer's disease pathogenesis.",
+    "pdf_path": null,
+    "pdf_available": false,
+    "supplement_paths": []
   }
 }
